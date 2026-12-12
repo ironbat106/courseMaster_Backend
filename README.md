@@ -1,4 +1,4 @@
-# CourseMaster Backend API — Ironbat106 Edition
+# CourseMaster Backend API
 
 A maintained Node.js/Express API for the CourseMaster learning platform. The project uses MongoDB through Mongoose, JWT bearer authentication, bcrypt password hashing, and Zod request validation.
 
