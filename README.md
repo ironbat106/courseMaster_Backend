@@ -105,7 +105,3 @@ git branch -M main
 git remote add origin https://github.com/ironbat106/CourseMaster_Backend.git
 git push -u origin main
 ```
-
-## Repository
-
-Target repository: https://github.com/ironbat106/CourseMaster_Backend
